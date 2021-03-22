@@ -13,6 +13,7 @@ GAS N GO: ENTITIES – ATTRIBUTES.
        *Car/Bike info: CAR/BIKE DESCRIPTION.
        *Booking system: ID, SERVICE TITLE, DATE & TIME.
        *Payment System: Payment type (BKASH, NOGOD, ROCKET, CREDIT/DEBIT CARD), Payment confirmation code, Serial/Transaction ID.
+       *Wash INFO: Wash type, wash date & time, wash payment system.
 ***Product Info:
       *Stock Info: stk limit, stk description, stk type, stk item, stk number/ID.
       *CAR/BIKE’S Parts info: PARTS NAME, PARTS ID, PARTS PRICE.
