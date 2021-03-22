@@ -1,7 +1,7 @@
 GAS N GO: ENTITIES – ATTRIBUTES.
 ## User Information: 
 ### Customer: 
-ID, NAME, CONTACT NUMBER, MAIL.
+ID, NAME, CONTACT NUMBER, MAIL, DRIVING LICENSE.
 ### Servicer/Employer:
  NAME, ID, CONTACT NUMBER, MAIL, ADDRESS
 ### Supplier:
@@ -9,8 +9,6 @@ ID, NAME, CONTACT NUMBER, MAIL.
 ## Car/Bike Information:
 ### Car/Bike: 
 CAR/BIKE NAME & MODEL, REGISTRATION NUMBER.
-### Owner/Driver info: 
-OWNER/DRIVER NAME, DRIVING LICENSE, CONTACT NUMBER
 ## Pump Services:
 ### Service info:
  GAS, OCTANE, DIESEL, PETROL, FUEL.
