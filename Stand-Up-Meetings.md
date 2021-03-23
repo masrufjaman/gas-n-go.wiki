@@ -95,7 +95,6 @@ If you want to see more information about each meeting, please **scroll down**.
 * ### Plan
 1. Customer table
 2. Homepage
-3. 
 * ### Build
 1. ER Diagram
 2. Homepage on progress
@@ -107,9 +106,8 @@ If you want to see more information about each meeting, please **scroll down**.
 
 |  Plan  | Assign(initial) | Deadline |
 |:------:|:---------------:|:--------:|
-| Plan-1 |        AR       |  Mar 24  |
-| Plan-2 |        HM       |  Mar 2  |
-| Plan-3 |        MJ       |  Mar 2  |
+| Plan-1 |        AR, MJ       |  Mar 24  |
+| Plan-2 |        HM, MJ       |  Mar 24  |
 <br>
 
 ### Recording: [Download]()
