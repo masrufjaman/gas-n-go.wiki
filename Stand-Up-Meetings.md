@@ -8,25 +8,99 @@ We mainly focus on three questions in every meeting that is:
 If you want to see more information about each meeting, please **scroll down**.
 |             Question             |         Name         | Mar 21 | Mar 22 | Mar 23 | Mar 24 | Mar 25 | Mar 26 | Mar 27 | Mar 28 | Mar 29 | Mar 30 | Mar 31 | Apr 1 | Apr 2 | Apr 3 | Apr 4 | Apr 5 | Apr 6 | Apr 7 | Apr 8 | Apr 9 | Apr 10 | Apr 11 | Apr 12 | Apr 13 | Apr 14 | Apr 15 | Apr 16 | Apr 17 |
 |:--------------------------------:|:--------------------:|:------:|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|--------|--------|--------|--------|--------|
-|                                  |      Humayra Mim     |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|    What did you do yesterday?    | Anandah Hossain Rafi |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|                                  |    Md Masruf Jaman   |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|                                  |      Humayra Mim     |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|      What will you do today?     | Anandah Hossain Rafi |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|                                  |    Md Masruf Jaman   |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |      Humayra Mim     |    -    |    -    |    Template folder & html    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|    What did you do yesterday?    | Anandah Hossain Rafi |    -    |    -    |    Entities & Attributes    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |    Md Masruf Jaman   |    -    |    -    |    Link folder    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |      Humayra Mim     |    -    |    Template folder & html    |    Homepage Design    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |    Md Masruf Jaman   |    -    |    Link folder    |    Static folder for CSS file    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 | What blockers stand in your way? | Anandah Hossain Rafi |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |        |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 
-### Q & A:
-|             Question             |         Name         | Answer |
-|:--------------------------------:|:--------------------:|:------:|
-|                                  |      Humayra Mim     |        |
-|    What did you do yesterday?    | Anandah Hossain Rafi |        |
-|                                  |    Md Masruf Jaman   |        |
-|                                  |      Humayra Mim     |        |
-|      What will you do today?     | Anandah Hossain Rafi |        |
-|                                  |    Md Masruf Jaman   |        |
-|                                  |      Humayra Mim     |        |
-| What blockers stand in your way? | Anandah Hossain Rafi |        |
-|                                  |    Md Masruf Jaman   |        |
+
+<br><br><br>
+## Mar 21, 2021
+### Start time: 11.00 PM
+### Attendees
+1. Humayra Mim (HM)
+2. Anandah Hossain Rafi (AH)
+3. Md Masruf Jaman (MJ)
+<br>
+
+* ### Plan
+1. Make initial templates folder and HTML file
+2. Link this folder to the main project
+3. Find out Entities and Attributes for Database Schema and update on the wiki
+
+|  Plan  | Assign(initial) | Deadline |
+|:------:|:---------------:|:--------:|
+| Plan-1 |        HM       |  Mar 22  |
+| Plan-2 |        MJ       |  Mar 22  |
+| Plan-3 |        AH       |  Mar 22  |
+### End time: 11.59 PM
+
+<br><br>
+## Mar 22, 2021
+### Start time: 10.00 PM
+### Attendees
+1. Md Masruf Jaman (MJ)
+2. Anandah Hossain Rafi (AH)
+3. Humayra Mim (HM)
+<br>
+
+* ### Plan
+1. ER Diagram
+2. Homepage Design
+3. Static folder for CSS file
+* ### Build
+1. Templates folder and HTML file
+2. Link folders
+3. Update Entities and Attributes on the wiki
+* ### Review
+1. Build-3: Nice job
+2. Build-1: Work properly
+
+|  Plan  | Assign(initial) | Deadline |
+|:------:|:---------------:|:--------:|
+| Plan-1 |        AH       |  Mar 23  |
+| Plan-2 |        HM       |  Mar 24  |
+| Plan-3 |        MJ       |  Mar 23  |
+<br>
+
+### Recording: [Download](https://craig.horse/?id=531158079&key=289033435)
+
+### End time: 11.45 PM
+
+<br><br>
+## Mar 23, 2021
+### Start time: 10.00 PM
+### Attendees
+1. Md Masruf Jaman (MJ)
+2. Anandah Hossain Rafi (AH)
+3. Humayra Mim (HM)
+<br>
+
+* ### Plan
+1. 
+2. 
+3. 
+* ### Build
+1. 
+2. 
+3. 
+* ### Review
+1. Build-1: 
+2. Build-2: 
+3. Build-3: 
+
+|  Plan  | Assign(initial) | Deadline |
+|:------:|:---------------:|:--------:|
+| Plan-1 |        AH       |  Mar 2  |
+| Plan-2 |        HM       |  Mar 2  |
+| Plan-3 |        MJ       |  Mar 2  |
+<br>
+
+### Recording: [Download]()
+
+### End time: 11.45 PM
