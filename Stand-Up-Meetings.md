@@ -1,4 +1,10 @@
-## Platform: [Discord](https://discord.com/)
+## Stack we work with
+<img align="left" alt="Jupyter Notebook" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Discord_Color_Text_Logo.svg/768px-Discord_Color_Text_Logo.svg.png" />
+<img align="left" alt="Jupyter Notebook" width="26px" src="https://images.discordapp.net/avatars/272937604339466240/2f5382bb33d016c8c25b7f18acf898cc.png?size=128" />
+<br><br>
+
+### Our Channel: [👫 Stand-up meeting](https://discord.gg/5wCV8KhX)
+
 We mainly focus on three questions in every meeting that is:
 1. What did we do yesterday?
 2. What will we do today?
