@@ -1,4 +1,6 @@
 GAS N GO: ENTITIES – ATTRIBUTES.
+
+[ER Diagram](https://drive.google.com/file/d/18zVDMk9Dj8hTKkt1TrWDr7UmRGtgPEAZ/view?usp=sharing)
 ## User Information: 
 ### Customer: 
 ID, NAME, CONTACT NUMBER, MAIL, DRIVING LICENSE.
