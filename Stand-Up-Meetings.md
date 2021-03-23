@@ -88,18 +88,18 @@ If you want to see more information about each meeting, please **scroll down**.
 ### Start time: 10.00 PM
 ### Attendees
 1. Md Masruf Jaman (MJ)
-2. Anandah Hossain Rafi (AH)
+2. Anandah Hossain Rafi (AR)
 3. Humayra Mim (HM)
 <br>
 
 * ### Plan
-1. 
-2. 
+1. Customer table
+2. Homepage
 3. 
 * ### Build
-1. 
-2. 
-3. 
+1. ER Diagram
+2. Homepage on progress
+3. Static folder
 * ### Review
 1. Build-1: 
 2. Build-2: 
@@ -107,7 +107,7 @@ If you want to see more information about each meeting, please **scroll down**.
 
 |  Plan  | Assign(initial) | Deadline |
 |:------:|:---------------:|:--------:|
-| Plan-1 |        AH       |  Mar 2  |
+| Plan-1 |        AR       |  Mar 24  |
 | Plan-2 |        HM       |  Mar 2  |
 | Plan-3 |        MJ       |  Mar 2  |
 <br>
