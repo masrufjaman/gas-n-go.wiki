@@ -6,9 +6,9 @@ ID, NAME, CONTACT NUMBER, MAIL, DRIVING LICENSE.
  NAME, ID, CONTACT NUMBER, MAIL, ADDRESS
 ### Supplier:
  NAME, CONTACT NUMBER, MAIL
-## Car/Bike Information:
-### Car/Bike: 
-CAR/BIKE NAME & MODEL, REGISTRATION NUMBER.
+## Vehicles Information:
+### Vehicles: 
+VEHICLES NAME & MODEL, REGISTRATION NUMBER.
 ## Pump Services:
 ### Service info:
  GAS, OCTANE, DIESEL, PETROL, FUEL.
