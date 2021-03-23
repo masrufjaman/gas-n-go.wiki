@@ -1,1 +1,1 @@
-Platform: [Discord](https://discord.gg/MHtMuGXMg3)
+Platform: [Discord](https://discord.com/)
