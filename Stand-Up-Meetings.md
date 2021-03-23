@@ -26,6 +26,7 @@ If you want to see more information about each meeting, please **scroll down**.
 
 
 <br><br><br>
+***
 ## Mar 21, 2021
 ### Start time: 11.00 PM
 ### Attendees
@@ -45,8 +46,10 @@ If you want to see more information about each meeting, please **scroll down**.
 | Plan-2 |        MJ       |  Mar 22  |
 | Plan-3 |        AH       |  Mar 22  |
 ### End time: 11.59 PM
+***
 
 <br><br>
+***
 ## Mar 22, 2021
 ### Start time: 10.00 PM
 ### Attendees
@@ -77,8 +80,10 @@ If you want to see more information about each meeting, please **scroll down**.
 ### Recording: [Download](https://craig.horse/?id=531158079&key=289033435)
 
 ### End time: 11.45 PM
+***
 
 <br><br>
+***
 ## Mar 23, 2021
 ### Start time: 10.00 PM
 ### Attendees
@@ -110,3 +115,4 @@ If you want to see more information about each meeting, please **scroll down**.
 ### Recording: [Download]()
 
 ### End time: 11.45 PM
+***
