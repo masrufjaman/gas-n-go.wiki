@@ -6,7 +6,7 @@ ID: 1813264642
 [![Gmail](https://img.shields.io/badge/%20-Send%20Mail-black?color=14171A&labelColor=0366d6&logo=gmail&logoColor=ffffff)](mailto:hossain.rafi@northsouth.edu)
 
 ***
-
+<img align="right" alt="Visual Studio Code" width="100px" src="https://scontent.fdac73-1.fna.fbcdn.net/v/t1.0-0/c0.0.600.600a/p600x600/124420311_3182013805261511_7389378188582952089_o.jpg?_nc_cat=106&ccb=1-3&_nc_sid=174925&_nc_eui2=AeHMeo_E7OmIWXx4kS8VSE-Cn1VbE3btEHafVVsTdu0QdokTmWZ41Bu7VVKozKwR2omyj7pOIqaiuEzDWJnjlHzc&_nc_ohc=joAW9xqJOaAAX9yNHJ4&_nc_ht=scontent.fdac73-1.fna&tp=27&oh=eec841bec8f2f09b1a9a90191d0bc280&oe=60817EE7" />
 
 **Humayra Mim**   
 ID: 1610050042  
