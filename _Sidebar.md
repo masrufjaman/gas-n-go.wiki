@@ -10,7 +10,6 @@
 * [Tools](https://github.com/masrufjaman/gas-n-go/wiki/Language,-IDE,-and-Tools#version-control)
 
 **Meetings**
-* [Stand-Up Meetings](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings)
 * [All in One](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#you-can-see-all-the-qa-in-the-given-table)
 * [Mar 21, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-21-2021) || [Mar 22, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-22-2021) || [Mar 23, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-23-2021)
 
