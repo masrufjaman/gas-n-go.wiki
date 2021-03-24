@@ -110,7 +110,7 @@ If you want to see more information about each meeting, please **scroll down**.
 | Plan-2 |        HM, MJ       |  Mar 24  |
 <br>
 
-### Recording: [Download]()
+### Recording: [Download](https://craig.horse/?id=727432911&key=844943713)
 
 ### End time: 11.45 PM
 ***
