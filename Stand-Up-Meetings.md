@@ -18,10 +18,10 @@ If you want to see more information about each meeting, please **scroll down**.
 |    What did you do yesterday?    | Anandah Hossain Rafi |    -    |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    -    |    Link folder    |    Static folder    |    Homepage(footer) and help rafi    |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |    -    |    Template folder & html    |    Homepage Design    |    Homepage    |    Homepage    |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |    All table    |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    Link folder    |    Static folder for CSS file    |    Use case diagram & Help them    |    Use Case Diagram & Homepage    |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |    -    |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-| What blockers stand in your way? | Anandah Hossain Rafi |    -    |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+| What blockers stand in your way? | Anandah Hossain Rafi |    -    |    -    |    Didn't know how to create table    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    to load static file    |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 
 
@@ -127,9 +127,10 @@ If you want to see more information about each meeting, please **scroll down**.
 <br>
 
 * ### Plan
-1. 
+1. Full Table
 2. Homepage
 3. Use Case Diagram
+4. Merge Branch
 * ### Build
 1. Customer table
 2. Homepage on progress
@@ -142,6 +143,7 @@ If you want to see more information about each meeting, please **scroll down**.
 | Plan-1 |        AR       |  Mar 25  |
 | Plan-2 |        HM, MJ       |  Mar 25  |
 | Plan-3 |        MJ       |  Mar 25  |
+| Plan-4 |        AR, MJ       |  Mar 25  |
 <br>
 
 ### Recording: [Download]()
