@@ -14,12 +14,12 @@ We mainly focus on three questions in every meeting that is:
 If you want to see more information about each meeting, please **scroll down**.
 |             Question             |         Name         | Mar 21 | Mar 22 | Mar 23 | Mar 24 | Mar 25 | Mar 26 | Mar 27 | Mar 28 | Mar 29 | Mar 30 | Mar 31 | Apr 1 | Apr 2 | Apr 3 | Apr 4 | Apr 5 | Apr 6 | Apr 7 | Apr 8 | Apr 9 | Apr 10 | Apr 11 | Apr 12 | Apr 13 | Apr 14 | Apr 15 | Apr 16 | Apr 17 |
 |:--------------------------------:|:--------------------:|:------:|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|--------|--------|--------|--------|--------|
-|                                  |      Humayra Mim     |    -    |    -    |    Template folder & html    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|    What did you do yesterday?    | Anandah Hossain Rafi |    -    |    -    |    Entities & Attributes    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|                                  |    Md Masruf Jaman   |    -    |    -    |    Link folder    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|                                  |      Humayra Mim     |    -    |    Template folder & html    |    Homepage Design    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|                                  |    Md Masruf Jaman   |    -    |    Link folder    |    Static folder for CSS file    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |      Humayra Mim     |    -    |    -    |    Template folder & html    |    Homepage    |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|    What did you do yesterday?    | Anandah Hossain Rafi |    -    |    -    |    Entities & Attributes    |    ER Diagram    |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |    Md Masruf Jaman   |    -    |    -    |    Link folder    |    Static folder    |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |      Humayra Mim     |    -    |    Template folder & html    |    Homepage Design    |    Homepage    |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |    Md Masruf Jaman   |    -    |    Link folder    |    Static folder for CSS file    |    Use case diagram & Help them    |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |    -    |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 | What blockers stand in your way? | Anandah Hossain Rafi |    -    |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    to load static file    |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
@@ -31,7 +31,7 @@ If you want to see more information about each meeting, please **scroll down**.
 ### Start time: 11.00 PM
 ### Attendees
 1. Humayra Mim (HM)
-2. Anandah Hossain Rafi (AH)
+2. Anandah Hossain Rafi (AR)
 3. Md Masruf Jaman (MJ)
 <br>
 
@@ -44,7 +44,7 @@ If you want to see more information about each meeting, please **scroll down**.
 |:------:|:---------------:|:--------:|
 | Plan-1 |        HM       |  Mar 22  |
 | Plan-2 |        MJ       |  Mar 22  |
-| Plan-3 |        AH       |  Mar 22  |
+| Plan-3 |        AR       |  Mar 22  |
 ### End time: 11.59 PM
 ***
 
@@ -54,7 +54,7 @@ If you want to see more information about each meeting, please **scroll down**.
 ### Start time: 10.00 PM
 ### Attendees
 1. Md Masruf Jaman (MJ)
-2. Anandah Hossain Rafi (AH)
+2. Anandah Hossain Rafi (AR)
 3. Humayra Mim (HM)
 <br>
 
@@ -72,7 +72,7 @@ If you want to see more information about each meeting, please **scroll down**.
 
 |  Plan  | Assign(initial) | Deadline |
 |:------:|:---------------:|:--------:|
-| Plan-1 |        AH       |  Mar 23  |
+| Plan-1 |        AR       |  Mar 23  |
 | Plan-2 |        HM       |  Mar 24  |
 | Plan-3 |        MJ       |  Mar 23  |
 <br>
@@ -88,17 +88,53 @@ If you want to see more information about each meeting, please **scroll down**.
 ### Start time: 10.00 PM
 ### Attendees
 1. Md Masruf Jaman (MJ)
-2. Anandah Hossain Rafi (AR)
-3. Humayra Mim (HM)
+2. Humayra Mim (HM)
+3. Anandah Hossain Rafi (AR)
 <br>
 
 * ### Plan
 1. Customer table
 2. Homepage
+3. Use Case Diagram
 * ### Build
 1. ER Diagram
 2. Homepage on progress
 3. Static folder
+* ### Review
+1. Build-1: Build with relationship
+2. Build-2: 
+3. Build-3: working properly
+
+|  Plan  | Assign(initial) | Deadline |
+|:------:|:---------------:|:--------:|
+| Plan-1 |        AR, MJ       |  Mar 24  |
+| Plan-2 |        HM, MJ       |  Mar 24  |
+| Plan-3 |        MJ       |  Mar 24  |
+<br>
+
+### Recording: [Download](https://craig.horse/?id=727432911&key=844943713)
+
+### End time: 11.55 PM
+***
+
+<br><br>
+***
+## Mar 24, 2021
+### Start time: .00 PM
+### Attendees
+1. Md Masruf Jaman (MJ)
+2. Anandah Hossain Rafi (AR)
+3. Humayra Mim (HM)
+<br>
+
+* ### Plan
+1. 
+2. 
+3. 
+* ### Build
+1. 
+2. 
+3. 
 * ### Review
 1. Build-1: 
 2. Build-2: 
@@ -106,11 +142,12 @@ If you want to see more information about each meeting, please **scroll down**.
 
 |  Plan  | Assign(initial) | Deadline |
 |:------:|:---------------:|:--------:|
-| Plan-1 |        AR, MJ       |  Mar 24  |
-| Plan-2 |        HM, MJ       |  Mar 24  |
+| Plan-1 |        AR       |  Mar 2  |
+| Plan-2 |        HM       |  Mar 2  |
+| Plan-3 |        MJ       |  Mar 2  |
 <br>
 
-### Recording: [Download](https://craig.horse/?id=727432911&key=844943713)
+### Recording: [Download]()
 
-### End time: 11.45 PM
+### End time: .00 PM
 ***
