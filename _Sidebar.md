@@ -5,7 +5,7 @@
 * [Database Schema](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA)
 
 **Tools**
-* [Language, IDE, and Tools](https://github.com/masrufjaman/gas-n-go/wiki/Language,-IDE,-and-Tools)
+* [[Language and IDE|Language, IDE, and Tools#Stack we work with]]
 * [[Tools|Language, IDE, and Tools#Version Control]]
 
 **Meetings**
