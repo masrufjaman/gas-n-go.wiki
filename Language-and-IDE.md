@@ -1,0 +1,35 @@
+## Stack we work with
+<br>
+
+<img align="left" alt="HTML5" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/768px-HTML5_logo_and_wordmark.svg.png" />
+<img align="left" alt="CSS3" width="28px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/544px-CSS3_logo_and_wordmark.svg.png" />
+<img align="left" alt="Javascript" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/900px-JavaScript-logo.png" />
+<img align="left" alt="Sass" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sass_Logo_Color.svg/768px-Sass_Logo_Color.svg.png" />
+<br><br><br>
+
+### Language
+<img align="left" alt="Python" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/729px-Python_logo_and_wordmark.svg.png" />
+<br><br><br>
+
+### Framework
+<img align="left" alt="Django" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Django_logo.png" />
+<br><br><br>
+
+### Database
+<img align="left" alt="SQLite" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/1/19/SQLite_Logo_4.png" />
+<br><br><br>
+
+### IDE
+<img align="left" alt="Visual Studio Code" width="40px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
+<img align="left" alt="Sublime Text" width="40px" src="https://cdn.worldvectorlogo.com/logos/sublime-text.svg" />
+<br><br><br>
+
+### Communication
+<img align="left" alt="Sublime Text" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Discord_Color_Text_Logo.svg/768px-Discord_Color_Text_Logo.svg.png" />
+<img align="left" alt="Sublime Text" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Facebook_Messenger_logo_2020.svg/768px-Facebook_Messenger_logo_2020.svg.png" />
+<br><br><br>
+
+### Web Tools
+<img align="left" alt="Sublime Text" width="80px" src="https://erdplus.com/erdplus_logo_large.png" />
+<img align="left" alt="Sublime Text" width="35px" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png" />
+<br><br><br>
