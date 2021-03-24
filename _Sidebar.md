@@ -2,7 +2,8 @@
 * [Home](https://github.com/masrufjaman/gas-n-go/wiki)
 
 **Fundamentals**
-* [Database Schema](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA)
+* [Database Schema](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA#user-information)
+* [ER Diagram](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA#er-diagram)
 
 **Tools**
 * [Language and IDE](https://github.com/masrufjaman/gas-n-go/wiki/Language,-IDE,-and-Tools#stack-we-work-with)
@@ -11,9 +12,7 @@
 **Meetings**
 * [Stand-Up Meetings](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings)
 * [All in One](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#you-can-see-all-the-qa-in-the-given-table)
-> [Mar 21, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-21-2021)
-> [Mar 22, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-22-2021)
-> [Mar 23, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-23-2021)
+* [Mar 21, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-21-2021) || [Mar 22, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-22-2021) || [Mar 23, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-23-2021)
 
 **About Us**
 * [Team Info](https://github.com/masrufjaman/gas-n-go/wiki/Team-Details)
