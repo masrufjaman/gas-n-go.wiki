@@ -21,7 +21,7 @@ If you want to see more information about each meeting, please **scroll down**.
 |      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |    All table    |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    Link folder    |    Static folder for CSS file    |    Use case diagram & Help them    |    Use Case Diagram & Homepage    |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |    -    |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-| What blockers stand in your way? | Anandah Hossain Rafi |    -    |    -    |    Didn't know how to create table    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+| What blockers stand in your way? | Anandah Hossain Rafi |    -    |    -    |    To create table    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    to load static file    |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 
 
@@ -29,7 +29,7 @@ If you want to see more information about each meeting, please **scroll down**.
 ***
 ## Mar 21, 2021
 ### Start time: 11.00 PM
-### Attendees
+### Participants
 1. Humayra Mim (HM)
 2. Anandah Hossain Rafi (AR)
 3. Md Masruf Jaman (MJ)
@@ -52,7 +52,7 @@ If you want to see more information about each meeting, please **scroll down**.
 ***
 ## Mar 22, 2021
 ### Start time: 10.00 PM
-### Attendees
+### Participants
 1. Md Masruf Jaman (MJ)
 2. Anandah Hossain Rafi (AR)
 3. Humayra Mim (HM)
@@ -86,7 +86,7 @@ If you want to see more information about each meeting, please **scroll down**.
 ***
 ## Mar 23, 2021
 ### Start time: 10.00 PM
-### Attendees
+### Participants
 1. Md Masruf Jaman (MJ)
 2. Humayra Mim (HM)
 3. Anandah Hossain Rafi (AR)
@@ -121,7 +121,7 @@ If you want to see more information about each meeting, please **scroll down**.
 ***
 ## Mar 24, 2021
 ### Start time: 10.30 PM
-### Attendees
+### Participants
 1. Md Masruf Jaman (MJ)
 2. Anandah Hossain Rafi (AR)
 <br>
@@ -155,7 +155,7 @@ If you want to see more information about each meeting, please **scroll down**.
 ***
 ## Mar 25, 2021
 ### Start time: 10.00 PM
-### Attendees
+### Participants
 1. Md Masruf Jaman (MJ)
 2. Anandah Hossain Rafi (AR)
 3. Humayra Mim (HM)
