@@ -34,7 +34,7 @@
 <br><br><br>
 
 ### Web Tools
-<img align="left" alt="Github" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/900px-Octicons-mark-github.svg.png" />
+<img align="left" alt="Github" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/900px-Octicons-mark-githb.svg.png" />
 <img align="left" alt="Erd Plus" width="80px" src="https://erdplus.com/erdplus_logo_large.png" />
 <img align="left" alt="Notion" width="35px" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png" />
 <br><br><br>
