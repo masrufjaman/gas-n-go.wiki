@@ -17,6 +17,7 @@
 
 ### Database
 <img align="left" alt="SQLite" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/1/19/SQLite_Logo_4.png" />
+<img align="left" alt="DB Browser for SQLite" width="46px" src="https://sqlitebrowser.org/images/sqlitebrowser.svg" />
 <br><br><br>
 
 ### IDE
@@ -37,4 +38,5 @@
 <img align="left" alt="Github" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/900px-Octicons-mark-githb.svg.png" />
 <img align="left" alt="Erd Plus" width="80px" src="https://erdplus.com/erdplus_logo_large.png" />
 <img align="left" alt="Notion" width="35px" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png" />
+<img align="left" alt="Creately" width="126px" src="https://d3n817fwly711g.cloudfront.net/images/header/logo-on-light-200x52.svg" />
 <br><br><br>
