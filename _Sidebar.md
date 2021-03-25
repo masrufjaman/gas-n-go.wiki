@@ -14,7 +14,7 @@
 * [Mar 21, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-21-2021) || [Mar 22, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-22-2021) || [Mar 23, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-23-2021) || [Mar 24, 2021](https://github.com/masrufjaman/gas-n-go/wiki/Stand-Up-Meetings#mar-24-2021)
 
 **Help**
-* [How to Run](https://github.com/masrufjaman/gas-n-go#how-to-run-the-project)
+* [How to Run](https://github.com/masrufjaman/gas-n-go/wiki/Help#how-to-run-the-project)
 
 **About Us**
 * [Team Info](https://github.com/masrufjaman/gas-n-go/wiki/Team-Details)
