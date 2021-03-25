@@ -158,30 +158,29 @@ If you want to see more information about each meeting, please **scroll down**.
 ### Participants
 1. Md Masruf Jaman (MJ)
 2. Anandah Hossain Rafi (AR)
-3. Humayra Mim (HM)
 <br>
 
 * ### Plan
-1. 
-2. 
-3. 
+1. Have to watch database tutorial video.
+2. Homepage
+3. Registration
 * ### Build
-1. 
-2. 
-3. 
+1. Full Table
+2. HomePage on progress
+3. Use Case Diagram
 * ### Review
-1. Build-1: 
-2. Build-2: 
-3. Build-3: 
+1. Build-1: It worked successfully.
+2. Build-2: Header, Navbar and footer working.
+3. Build-3: We will add more if needed in future.
 
 |  Plan  | Assign(initial) | Deadline |
 |:------:|:---------------:|:--------:|
-| Plan-1 |        AR       |  Mar 2  |
-| Plan-2 |        HM       |  Mar 2  |
-| Plan-3 |        MJ       |  Mar 2  |
+| Plan-1 |        AR       |  Mar 26  |
+| Plan-2 |        HM, MJ, AR      |  Mar 26  |
+| Plan-3 |        MJ       |  Mar 26  |
 <br>
 
 ### Recording: [Download]()
 
-### End time: 11.45 PM
+### End time: 11.55 PM
 ***
