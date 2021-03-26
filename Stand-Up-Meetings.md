@@ -15,7 +15,7 @@ If you want to see more information about each meeting, please **scroll down**.
 |             Question             |         Name         | Mar 21 | Mar 22 | Mar 23 | Mar 24 | Mar 25 | Mar 26 | Mar 27 | Mar 28 | Mar 29 | Mar 30 | Mar 31 | Apr 1 | Apr 2 | Apr 3 | Apr 4 | Apr 5 | Apr 6 | Apr 7 | Apr 8 | Apr 9 | Apr 10 | Apr 11 | Apr 12 | Apr 13 | Apr 14 | Apr 15 | Apr 16 | Apr 17 |
 |:--------------------------------:|:--------------------:|:------:|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|--------|--------|--------|--------|--------|
 |                                  |      Humayra Mim     |    -    |    -    |    Template folder & html    |    Homepage    |    Homepage    |    Homepage    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|    What did you do yesterday?    | Anandah Hossain Rafi |    -    |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |   Full Table     |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|    What did you do yesterday?    | Anandah Hossain Rafi |    -    |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |   Full Table     |    watch database tutorial video    |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    -    |    Link folder    |    Static folder    |    Homepage(footer) and help rafi    |    Use Case Diagram    |    Registration    |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |    -    |    Template folder & html    |    Homepage Design    |    Homepage    |    Homepage    |    Homepage    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |    All table    |    Homepage and watch db video    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
@@ -200,13 +200,11 @@ If you want to see more information about each meeting, please **scroll down**.
 2. Homepage
 3. Registration link to database and Login
 * ### Build
-1. Full Table
+1. Registration
 2. HomePage on progress
-3. Registration
 * ### Review
-1. Build-1: 
+1. Build-1: Successfully work
 2. Build-2: 
-3. Build-3: Successfully work.
 
 |  Plan  | Assign(initial) | Deadline |
 |:------:|:---------------:|:--------:|
