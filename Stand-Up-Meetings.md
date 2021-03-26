@@ -16,9 +16,9 @@ If you want to see more information about each meeting, please **scroll down**.
 |:--------------------------------:|:--------------------:|:------:|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|--------|--------|--------|--------|--------|
 |                                  |      Humayra Mim     |    -    |    -    |    Template folder & html    |    Homepage    |    Homepage    |    Homepage    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |    What did you do yesterday?    | Anandah Hossain Rafi |    -    |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |   Full Table     |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|                                  |    Md Masruf Jaman   |    -    |    -    |    Link folder    |    Static folder    |    Homepage(footer) and help rafi    |    Use Case Diagram    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|                                  |    Md Masruf Jaman   |    -    |    -    |    Link folder    |    Static folder    |    Homepage(footer) and help rafi    |    Use Case Diagram    |    Registration    |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |    -    |    Template folder & html    |    Homepage Design    |    Homepage    |    Homepage    |    Homepage    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
-|      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |    All table    |    Homepage and watch db video    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
+|      What will you do today?     | Anandah Hossain Rafi |    -    |    Entities & Attributes    |    ER Diagram    |    Customer table    |    All table    |    Homepage and watch db video    |    Registration link to database and Login    |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |    Md Masruf Jaman   |    -    |    Link folder    |    Static folder for CSS file    |    Use case diagram & Help them    |    Use Case Diagram & Homepage    |    Registration    |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 |                                  |      Humayra Mim     |    -    |        |        |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
 | What blockers stand in your way? | Anandah Hossain Rafi |    -    |    -    |    To create table    |        |        |        |        |        |        |        |        |       |       |       |       |       |       |       |       |       |        |        |        |        |        |        |        |        |
@@ -184,3 +184,37 @@ If you want to see more information about each meeting, please **scroll down**.
 
 ### End time: 11.55 PM
 ***
+
+<br><br>
+***
+## Mar 26, 2021
+### Start time: 10.00 PM
+### Participants
+1. Md Masruf Jaman (MJ)
+2. Anandah Hossain Rafi (AR)
+3. Humayra Mim (HM)
+<br>
+
+* ### Plan
+1. 
+2. Homepage
+3. Registration link to database and Login
+* ### Build
+1. Full Table
+2. HomePage on progress
+3. Registration
+* ### Review
+1. Build-1: 
+2. Build-2: 
+3. Build-3: Successfully work.
+
+|  Plan  | Assign(initial) | Deadline |
+|:------:|:---------------:|:--------:|
+| Plan-1 |        AR       |  Mar 2  |
+| Plan-2 |        HM      |  Mar 2  |
+| Plan-3 |        MJ       |  Mar 27  |
+<br>
+
+### Recording: [Download]()
+
+### End time: 11.55 PM
