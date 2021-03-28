@@ -1,2 +1,2 @@
 ## Use Case Diagram:
-![Use Case Diagram](https://github.com/masrufjaman/gas-n-go/blob/home_page/Project%20Structure%20Files/Gas%20N%20Go.png?raw=true)
+![Use Case Diagram](https://github.com/masrufjaman/gas-n-go/blob/feature-accounts/Project%20Structure%20Files/Gas_N_Go_useCaseDiagram.png?raw=true)
