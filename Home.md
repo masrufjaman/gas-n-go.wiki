@@ -3,7 +3,9 @@
 **Category: Web Application**
 <br><br>
 
-**[ [View Deployment](https://gas-n-go.herokuapp.com/) ]**
+|[View Deployment](https://gas-n-go.herokuapp.com/)|
+|---|
+
 <br><br>
 
 ## Download
