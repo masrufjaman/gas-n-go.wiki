@@ -9,13 +9,13 @@
 * [Use Case Diagram](https://github.com/masrufjaman/gas-n-go/wiki/Diagrams#use-case-diagram)
 * [Use Case Details](https://github.com/masrufjaman/gas-n-go/wiki/Diagrams#use-case-diagram)
 
-**Database**
-* [ER Diagram](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA#er-diagram)
-* [Database Details](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA#user-information)
-
 **UI / UX**
 * [Wireframe](https://github.com/masrufjaman/gas-n-go/wiki/UI_UX#wireframes)
 * [Design]()
+
+**Database**
+* [ER Diagram](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA#er-diagram)
+* [Database Details](https://github.com/masrufjaman/gas-n-go/wiki/DATABASE-SCHEMA#user-information)
 
 **Tools**
 * [Language and IDE](https://github.com/masrufjaman/gas-n-go/wiki/Language,-IDE,-and-Tools#stack-we-work-with)
