@@ -23,6 +23,7 @@
 ### IDE
 <img align="left" alt="Visual Studio Code" width="40px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
 <img align="left" alt="Sublime Text" width="40px" src="https://cdn.worldvectorlogo.com/logos/sublime-text.svg" />
+<img align="left" alt="Atom" width="40px" src="https://seeklogo.com/images/A/atom-logo-19BD90FF87-seeklogo.com.png" />
 <br><br><br>
 
 ### Version Control
@@ -39,4 +40,9 @@
 <img align="left" alt="Erd Plus" width="80px" src="https://erdplus.com/erdplus_logo_large.png" />
 <img align="left" alt="Notion" width="35px" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png" />
 <img align="left" alt="Creately" width="126px" src="https://d3n817fwly711g.cloudfront.net/images/header/logo-on-light-200x52.svg" />
+<br><br><br>
+
+### Local Tools
+<img align="left" alt="Paint" width="36px" src="https://images.sftcdn.net/images/t_app-logo-xl,f_auto/p/ad1de8c1-a23d-4e96-9b21-0ce5aec78b2d/808247726/ms-paint-logo.jpg" />
+<img align="left" alt="Terminal" width="36px" src="https://seeklogo.com/images/T/terminal-logo-D3918B1E3A-seeklogo.com.png" />
 <br><br><br>
