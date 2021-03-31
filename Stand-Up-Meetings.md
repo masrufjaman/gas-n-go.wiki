@@ -276,9 +276,43 @@ If you want to see more information about each meeting, please **scroll down**.
 
 |  Plan  | Assign(initial) | Deadline |
 |:------:|:---------------:|:--------:|
-| Plan-1 |        AR, MJ        |  Mar 31  |
+| Plan-1 |        AR        |  Mar 31  |
 | Plan-2 |        HM      |  Mar 28  |
 | Plan-3 |        MJ       |  Apr 01  |
+<br>
+
+### Recording: [Download]()
+
+### End time: 11.45 PM
+
+<br><br>
+***
+## Mar 31, 2021
+### Start time: 11.00 PM
+### Participants
+1. Md Masruf Jaman (MJ)
+2. Anandah Hossain Rafi (AR)
+3. Humayra Mim (HM)
+<br>
+
+* ### Plan
+1. Functional requirements(User Story,), About Us page
+2. Servicing Page
+3. Login and Registration
+* ### Build
+1. Brief Introduction, Intended Audience, Intended Use, Stake Holders
+2. 
+3.
+* ### Review
+1. Build-1: 
+2. Build-2:
+2. Build-3: 
+
+|  Plan  | Assign(initial) | Deadline |
+|:------:|:---------------:|:--------:|
+| Plan-1 |        AR, HM        |  Apr 02  |
+| Plan-2 |        HM      |  Apr 05  |
+| Plan-3 |        MJ       |  Apr 02  |
 <br>
 
 ### Recording: [Download]()
