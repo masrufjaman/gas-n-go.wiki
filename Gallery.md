@@ -1,1 +1,1 @@
-<img align="left" width="500" src="https://github.com/masrufjaman/gas-n-go/blob/feature-accounts/Project%20Structure%20Files/Coding%20Corner/registration.png?raw=true">
+<img align="left" width="500" src="https://github.com/masrufjaman/gas-n-go/blob/feature-accounts/Project%20Structure%20Files/Coding%20Corner/registration.png?raw=true"> <img align="left" width="500" src="https://github.com/masrufjaman/gas-n-go/blob/feature-accounts/Project%20Structure%20Files/Coding%20Corner/navbar.png?raw=true">
