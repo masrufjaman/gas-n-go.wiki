@@ -1,7 +1,7 @@
 # Gas Fill And Service System
 
 **Category: Web Application**
-<br><br>
+![logo](https://github.com/masrufjaman/gas-n-go/blob/home_page/home/static/home/images/logo.png?raw=true)
 
 |[View Deployment](https://gas-n-go.herokuapp.com/)|
 |---|
