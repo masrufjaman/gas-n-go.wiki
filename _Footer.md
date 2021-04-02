@@ -6,5 +6,5 @@
 
 ***
 
-<img align="right" alt="Github" width="20px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/900px-Octicons-mark-githb.svg.png" />
+<img align="right" alt="Github" width="25px" src="https://github.com/masrufjaman/gas-n-go/blob/home_page/home/static/home/images/icon.png?raw=true" />
 <p align="Center">Copyright &copy; 2021 <a href="https://github.com/masrufjaman/gas-n-go">| 𝘎𝘢𝘴 𝘕 𝘎𝘰 |</a> All Rights Reserved</p>
