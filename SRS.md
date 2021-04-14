@@ -22,37 +22,36 @@ This system will eventually benefit to the users who are not willing to go throu
 *Software Engineer 
 *Project Developer
 
-## Functional Requirements: 
-# User Story: 
-As a new customer
+### Functional Requirements: 
+##  User Story: 
+# As a new customer
 I want to register my account
 So that I can get benefit from here
-As a Registered customer
+# As a Registered customer
 I want to take services
 So that I can save my valuable time
-As a Registered customer
+# As a Registered customer
 I want to change my password
 So that I can keep my account secured
-As a Registered customer
+# As a Registered customer
 I want to get a system to enter my personal information and payment details
 So that I can take services and make payment without any hassle
-
-As a customer
+# As a customer
 I want to choose a product 
 So that I can place an order
-As a customer
+# As a customer
 I want to add prefer product in my cart
 So that I can initiate the transaction later
-As a customer
+# As a customer
 I want to get a payment page
 So that I can purchase this successfully
-As a customer
+# As a customer
 I want to 
 So that
-As a customer
+# As a customer
 I want to 
 So that
-As a customer
+# As a customer
 I want to 
 So that
 
