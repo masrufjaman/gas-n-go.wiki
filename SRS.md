@@ -8,54 +8,72 @@ Finally, the main purpose of our project is to save the user’s valuable time a
 ## Intended Audience: 
 This system will eventually benefit to the users who are not willing to go through the hassle of buying good products and get better services from service center and also those who are facing difficulties to take fuel from the Filling Station. So this “Gas Fill and Service System” is a platform where people can easily get services from this. We have considered three audience in this software which is User, Service Provider and Admin. Firstly, User can take service from here. Then a Service Provider can provides the service and show their product information. And lastly, we are considering admin as our audience because admin have to control these Users and Service Provider information and have to manage the whole software. 
 
-## STAKEHOLDERS: 
-# External: 
-*Customer 
-*Service Provider 
-*Admin 
-*Salesman 
-*Servicer 
-*Receptionist
+## STAKEHOLDERS:  
+### External
+Customer 
+Service Provider 
+Admin 
+Salesman 
+Servicer 
+Receptionist
 
-#Internal: 
-*Project Manager 
-*Software Engineer 
-*Project Developer
+### Internal: 
+Project Manager 
+Software Engineer 
+Project Developer
 
-### Functional Requirements: 
-##  User Story: 
-# As a new customer
-I want to register my account
-So that I can get benefit from here
-# As a Registered customer
-I want to take services
-So that I can save my valuable time
-# As a Registered customer
-I want to change my password
-So that I can keep my account secured
-# As a Registered customer
-I want to get a system to enter my personal information and payment details
-So that I can take services and make payment without any hassle
-# As a customer
-I want to choose a product 
-So that I can place an order
-# As a customer
-I want to add prefer product in my cart
-So that I can initiate the transaction later
-# As a customer
-I want to get a payment page
-So that I can purchase this successfully
-# As a customer
-I want to 
-So that
-# As a customer
-I want to 
-So that
-# As a customer
-I want to 
-So that
+## Functional Requirements: 
+###  User Story: 
+**As a** new customer
 
+**I want** to register my account
 
+**So that** I can get benefit from here
 
+***
 
+**As a** Registered customer
 
+**I want** to take services
+
+**So that** I can save my valuable time
+
+***
+
+**As a** Registered customer
+
+**I want** to change my password
+
+**So that** I can keep my account secured
+
+***
+
+**As a** Registered customer
+
+**I want** to get a system to enter my personal information and payment details
+
+**So that** I can take services and make payment without any hassle
+
+***
+
+**As a** customer
+
+**I want** to choose a product 
+
+**So that** I can place an order
+
+***
+
+**As a** customer
+
+**I want** to add preferred products to my cart
+
+**So that** I can initiate the transaction later
+
+***
+
+**As a** customer
+
+**I want** to get a payment page
+
+**So that** I can purchase this successfully
