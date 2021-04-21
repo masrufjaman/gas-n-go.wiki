@@ -77,3 +77,70 @@ Project Developer
 **I want** to get a payment page
 
 **So that** I can purchase this successfully
+
+***
+
+**As a** customer 
+
+**I want** a page to enter my personal information and payment details
+
+**So that** I can easily transact
+
+***
+
+**As a** customer
+
+**I want** to get a membership card
+
+**So that** I can get more offer from here
+
+***
+
+**As a** customer
+
+**I want** to give some feedback
+ 
+**So that** people can see their review
+
+***
+
+**As a** customer
+
+**I want** to get receipt
+
+**So that** I can see my transaction confirmation
+
+***
+ 
+**Service Provider:
+**As a** User
+
+**I want** a page
+
+**So that** I can see the all order
+
+***
+
+**As a** User
+
+**I want** a transaction page
+
+**So that** I can see the accounting cost
+
+**Admin: 
+
+***
+
+**As an** Admin
+
+**I want** to see the admin dashboard
+
+**So that** I can update some records if necessary
+
+***
+
+**As an** Admin
+
+**I want** to collect every feedback
+
+**So that** I can work with all the feedback
